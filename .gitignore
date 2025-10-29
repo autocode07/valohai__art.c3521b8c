@@ -1,0 +1,15 @@
+*.egg
+*.egg-info/
+*.py[cod]
+*cache
+*log
+.coverage
+.coverage.*
+.idea
+/*_test.py
+build/
+coverage.xml
+dist/
+htmlcov
+lib/
+lib64/
